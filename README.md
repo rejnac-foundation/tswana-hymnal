@@ -1,7 +1,7 @@
 # Keresete mo Kopelong
 
 
-The repository contains all the 300 Keresete mo Kopelong hymnal lyrics in Swahili language also called Keresete mo Kopelong
+The repository contains all the 300 Keresete mo Kopelong hymnal lyrics in Tswana language also called Keresete mo Kopelong
 
 Disclosure: The lyrics were prepared on VideoPsalm Church Presentation software (open-source), exported in its native (.vpc) format, and extracted as (.Json) file.
 
